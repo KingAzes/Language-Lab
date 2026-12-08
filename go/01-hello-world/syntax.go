@@ -1,11 +1,17 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"math"
+)
 
 // declare variable outside function
 var j int
 var i int = 12
 var l = 05
+
+// declare constant variable
+const pi = math.Pi
 
 func main() {
 	// print function
@@ -49,5 +55,11 @@ func main() {
 	var r, s, t string = "a", "b", "c"
 
 	fmt.Println(q, r, w, s, e, t)
+
+	fmt.Println(pi)
+
+	var _1output = a + x
+
+	fmt.Println(_1output)
 
 }
