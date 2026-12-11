@@ -60,6 +60,12 @@ func main() {
 
 	var _1output = a + x
 
+	var ikan, ayam string = "enak", "sehat"
+
 	fmt.Println(_1output)
+
+	fmt.Println("hey makan ayam dan ikan itu", ikan, "&", ayam)
+
+	fmt.Print(ikan, "\n", ayam, "\n")
 
 }
